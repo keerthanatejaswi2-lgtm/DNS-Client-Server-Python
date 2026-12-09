@@ -122,7 +122,7 @@ This is an educational DNS-resolution demonstration. It does not implement the D
 
 ## Author
 
-**Aguluri Mahesh**
+**KEERTHANA TEJSWI**
 
 Computer Science and Engineering – Artificial Intelligence & Machine Learning
 
